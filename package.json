@@ -14,8 +14,8 @@
     "generate:settings-index": "node scripts/generate-settings-search-index.cjs"
   },
   "dependencies": {
-    "@tanstack/react-virtual": "3.14.31",
-    "lucide-react": "^1.86.0"
+    "@tanstack/react-virtual": "3.14.32",
+    "lucide-react": "^1.89.0"
   },
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
@@ -32,8 +32,8 @@
     "husky": "^9.1.7",
     "i18next": "^26.7.2",
     "jsdom": "^31.0.1",
-    "lint-staged": "^17.6.3",
-    "prettier": "3.10.1",
+    "lint-staged": "^17.7.0",
+    "prettier": "3.10.2",
     "react-i18next": "^17.1.13",
     "sonner": "^2.0.8",
     "typescript": "~7.0.2",
